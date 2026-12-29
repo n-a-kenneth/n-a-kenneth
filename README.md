@@ -1,38 +1,23 @@
-<div align="center">
-
-# Nikesh Kenneth
-
-**Software Engineering · Full-Stack Development · ML/AI**  
-BSc (Hons) Computer Science & Engineering @ IIT (University of Westminster) · Looking for R&D, Full-Stack, or ML/AI Internships
-
-[![LinkedIn](https://shields.io)](https://linkedin.com)
-[![Trota](https://shields.io)](https://trota.io)
-[![Email](https://shields.io)](mailto:n.a.kenneth2004@gmail.com)
-
-</div>
-
----
-
-### Currently Building & Researching
-* **Trota** — Leading development on a privacy-preserving health assistant in English, Sinhala, and Tamil using two-stage SQL metadata filtering, vector search (FAISS/ChromaDB), and local pre-egress PII/PHI redaction.
-* **MOIRAI** — Building a 4-service Spring Boot 3 ecosystem governed via WSO2 API Manager (OAuth2/JWT, tiered throttling, fault injection) paired with a React + Recharts observability dashboard.
-* **Research** — Lead author on *Least Leakage from Least Power: Deterministic Guardrails for Privacy-Preserving Clinical RAG* (in preparation), evaluating deterministic local controls vs. probabilistic LLM guardrails.
-* **Outside Code** — Chief Batch Representative at IIT and music producer/composer as **Δxolotl** (*HoYoFair 2025*).
-
----
-
-### Tech Stack
-
-| Domain | Technologies |
-| :--- | :--- |
-| **Languages** | ![Java](https://shields.io) ![Python](https://shields.io) ![Rust](https://shields.io) ![JavaScript](https://shields.io) ![SQL](https://shields.io) |
-| **Backend & API** | ![Spring Boot](https://shields.io) ![WSO2](https://shields.io) ![PostgreSQL](https://shields.io) ![SQLite](https://shields.io) ![Docker](https://shields.io) |
-| **Frontend** | ![React](https://shields.io) ![Next.js](https://shields.io) ![Tailwind CSS](https://shields.io) ![Vite](https://shields.io) |
-| **AI & Retrieval** | ![RAG](https://shields.io) ![FAISS](https://shields.io) ![ChromaDB](https://shields.io) ![Claude](https://shields.io) ![Gemini](https://shields.io) |
-
----
-
-<div align="center">
-  <img height="155em" src="https://vercel.app" />
-  <img height="155em" src="https://vercel.app" />
-</div>
+# Hey, I'm Nikesh
+ 
+CS student at IIT in Sri Lanka, and chief rep for my batch. I'm into full-stack, AI and privacy.
+ 
+Away from code, I write and produce music as **Δxolotl**.
+ 
+[LinkedIn](https://www.linkedin.com/in/YOUR_LINKEDIN) · [Email](mailto:n.a.kenneth2004@gmail.com)
+ 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,python,rust,js,spring,postgres,sqlite,docker,react,nextjs,tailwind,vite&theme=dark&perline=12">
+  <img alt="Java, Python, Rust, JavaScript, Spring Boot, PostgreSQL, SQLite, Docker, React, Next.js, Tailwind CSS, Vite" src="https://skillicons.dev/icons?i=java,python,rust,js,spring,postgres,sqlite,docker,react,nextjs,tailwind,vite&theme=light&perline=12">
+</picture>
+ 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0d1117&color=8b949e&line=2f81f7&point=e6edf3&area_color=2f81f7&area=true&hide_border=true&hide_title=true">
+  <img alt="GitHub contributions over the last month" width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=ffffff&color=57606a&line=0969da&point=24292f&area_color=0969da&area=true&hide_border=true&hide_title=true">
+</picture>
+ 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=YOUR_GITHUB_USERNAME&theme=github_dark">
+  <img alt="Repositories by language" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=YOUR_GITHUB_USERNAME&theme=github">
+</picture>
+ 
